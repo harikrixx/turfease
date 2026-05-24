@@ -1,0 +1,12 @@
+git clone "repo name" (easy if collaborator)
+git checkout -b "branch name" (switches from main to another branch)
+
+for front end -
+npm ci (downloads as per package.lock.json) && npm start (will create latest npm environment and updates the .lock)
+npm run dev
+
+backend - 
+npm start (mongo_db)
+
+git push origin "branch name" ex: main or features/review_section
+git pull origin "branch name" 
